@@ -1,0 +1,14 @@
+#python 
+.venv/
+__pychache__/
+*.__pychache__
+# Flask
+instance/
+*.sqlite3
+practice.db
+
+#environment
+.environment
+# OS
+.DS_Store
+Thumbs.db
